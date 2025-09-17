@@ -1,0 +1,77 @@
+2025-09-17 10:54:51 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:19:57 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:20:00 [info]: Cron job started
+2025-09-17 11:20:01 [info]: External API called - received 5 books
+2025-09-17 11:20:01 [info]: Using Ethereal test account: yij6lqqt7vd5xtxk@ethereal.email
+2025-09-17 11:20:05 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:20:05 [info]: Preview URL: https://ethereal.email/message/aMrfscwdoJ-esJo1aMrftUmeNuhnJuefAAAAAUgfkxA-E6nSKBXLoQlOTa0
+2025-09-17 11:20:05 [info]: Cron job finished successfully
+2025-09-17 11:20:39 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:22:00 [info]: Cron job started
+2025-09-17 11:22:00 [info]: External API called - received 5 books
+2025-09-17 11:22:01 [info]: Using Ethereal test account: tywwq4lwdjjgcleb@ethereal.email
+2025-09-17 11:22:04 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:22:04 [info]: Preview URL: https://ethereal.email/message/aMrgKcwdoJ-esKo2aMrgK0meNuhnJufdAAAAAb5nwYAWGY9gAR6VG0GrnSk
+2025-09-17 11:22:04 [info]: Cron job finished successfully
+2025-09-17 11:24:00 [info]: Cron job started
+2025-09-17 11:24:00 [info]: External API called - received 5 books
+2025-09-17 11:24:00 [info]: Using Ethereal test account: tywwq4lwdjjgcleb@ethereal.email
+2025-09-17 11:24:04 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:24:04 [info]: Preview URL: https://ethereal.email/message/aMrgKcwdoJ-esKo2aMrgpPC5OCMQEfySAAAAAk8AggFCqhhyioXdvJ7St60
+2025-09-17 11:24:04 [info]: Cron job finished successfully
+2025-09-17 11:26:00 [info]: Cron job started
+2025-09-17 11:26:00 [info]: External API called - received 5 books
+2025-09-17 11:26:00 [info]: Using Ethereal test account: tywwq4lwdjjgcleb@ethereal.email
+2025-09-17 11:26:03 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:26:03 [info]: Preview URL: https://ethereal.email/message/aMrgKcwdoJ-esKo2aMrhG0meNuhnJuhSAAAAA7w.bpyfrheRtxR.BIgwXco
+2025-09-17 11:26:03 [info]: Cron job finished successfully
+2025-09-17 11:28:00 [info]: Cron job started
+2025-09-17 11:28:00 [info]: External API called - received 5 books
+2025-09-17 11:28:00 [info]: Using Ethereal test account: tywwq4lwdjjgcleb@ethereal.email
+2025-09-17 11:28:03 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:28:03 [info]: Preview URL: https://ethereal.email/message/aMrgKcwdoJ-esKo2aMrhk5nLqiVI2PiiAAAABFxmFsyMoa0QpPB4oFDKXXE
+2025-09-17 11:28:03 [info]: Cron job finished successfully
+2025-09-17 11:30:00 [info]: Cron job started
+2025-09-17 11:30:00 [info]: External API called - received 5 books
+2025-09-17 11:30:00 [info]: Using Ethereal test account: tywwq4lwdjjgcleb@ethereal.email
+2025-09-17 11:30:03 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:30:03 [info]: Preview URL: https://ethereal.email/message/aMrgKcwdoJ-esKo2aMriC5nLqiVI2PjVAAAABctHaQ.xKM1kjiWl0kPkAug
+2025-09-17 11:30:03 [info]: Cron job finished successfully
+2025-09-17 11:31:06 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:31:10 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:31:25 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:31:53 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:32:02 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:43:37 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:43:41 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:44:00 [info]: Cron job started
+2025-09-17 11:44:00 [info]: External API called - received 5 books
+2025-09-17 11:44:01 [info]: Using Ethereal test account: vfijg5f6uvyufy2s@ethereal.email
+2025-09-17 11:44:03 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:44:03 [info]: Preview URL: https://ethereal.email/message/aMrlUcwdoJ-esVXfaMrlU8eF5MdU8uX-AAAAAY.zxWN4eGCBIGEXidBJeK0
+2025-09-17 11:44:03 [info]: Cron job finished successfully
+2025-09-17 11:46:00 [info]: Cron job started
+2025-09-17 11:46:00 [info]: External API called - received 5 books
+2025-09-17 11:46:00 [info]: Using Ethereal test account: vfijg5f6uvyufy2s@ethereal.email
+2025-09-17 11:46:02 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:46:02 [info]: Preview URL: https://ethereal.email/message/aMrlUcwdoJ-esVXfaMrlypnLqiVI2PqdAAAAAk7rAIs5ZJzmJDAsn7MF4QY
+2025-09-17 11:46:02 [info]: Cron job finished successfully
+2025-09-17 11:47:46 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:48:00 [info]: Cron job started
+2025-09-17 11:48:00 [info]: External API called - received 5 books
+2025-09-17 11:48:01 [info]: Using Ethereal test account: ip7n6fu43lnlyyfe@ethereal.email
+2025-09-17 11:48:03 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:48:03 [info]: Preview URL: https://ethereal.email/message/aMrmQcwdoJ-esXjEaMrmQ0meNuhnJuqNAAAAASTViovJDgGWBWOHVXqdaeY
+2025-09-17 11:48:03 [info]: Cron job finished successfully
+2025-09-17 11:49:38 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:49:41 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:49:55 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:50:00 [info]: Cron job started
+2025-09-17 11:50:00 [info]: External API called - received 5 books
+2025-09-17 11:50:01 [info]: Using Ethereal test account: xzgbyqmuiobzlylm@ethereal.email
+2025-09-17 11:50:04 [info]: Email sent to tu-correo@ejemplo.com - Subject: Books from API
+2025-09-17 11:50:04 [info]: Preview URL: https://ethereal.email/message/aMrmucwdoJ-esYjfaMrmu8eF5MdU8uaCAAAAAfwxcsLMP-Exe4KHnvFzun4
+2025-09-17 11:50:04 [info]: Cron job finished successfully
+2025-09-17 11:50:30 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 11:50:37 [info]: Scheduling cron job: '*/2 * * * *'
+2025-09-17 13:36:34 [info]: Scheduling cron job: '*/2 * * * *'
